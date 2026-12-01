@@ -1,0 +1,25 @@
+/* Assistente virtual Beauty Schedule */
+.bs-chatbot{position:fixed;right:26px;bottom:24px;z-index:9999;font-family:'Segoe UI',Arial,sans-serif}
+.bs-chat-toggle{display:flex;align-items:center;gap:10px;border:0;border-radius:30px;padding:12px 19px;background:#4f5838;color:#fff;box-shadow:0 5px 22px #0003;cursor:pointer;font-size:14px;font-weight:600}
+.bs-chat-toggle-icon{font-size:22px;color:#e4ddc8}
+.bs-chat-window{display:none;position:absolute;right:0;bottom:62px;width:350px;height:490px;max-height:calc(100vh - 110px);background:#fbfaf6;border:1px solid #d8d0b4;border-radius:18px;box-shadow:0 10px 35px #0003;overflow:hidden;flex-direction:column}
+.bs-chat-window.bs-open{display:flex}
+.bs-chat-header{height:72px;flex-shrink:0;background:#4f5838;color:#fff;display:flex;align-items:center;padding:12px 15px;gap:11px}
+.bs-chat-avatar{width:39px;height:39px;border-radius:50%;background:#e7e0cc;color:#4f5838;display:grid;place-items:center;font-size:24px}
+.bs-chat-heading{display:flex;flex-direction:column;gap:4px;flex:1}
+.bs-chat-heading strong{font-size:15px}.bs-chat-heading small{font-size:11px;color:#e0dfd2}
+.bs-chat-close{background:transparent;border:0;color:#fff;font-size:27px;cursor:pointer;line-height:1}
+.bs-chat-messages{padding:17px 13px;overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:11px}
+.bs-chat-message{max-width:88%;padding:11px 13px;border-radius:14px;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.bs-chat-message.bot{align-self:flex-start;background:#eeecdf;color:#34382b;border-bottom-left-radius:4px}
+.bs-chat-message.user{align-self:flex-end;background:#596344;color:#fff;border-bottom-right-radius:4px}
+.bs-chat-message a{color:inherit;font-weight:700;text-decoration:underline}
+.bs-chat-quick{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.bs-chat-quick button{border:1px solid #879071;background:#fff;color:#4f5838;border-radius:18px;padding:7px 10px;font-size:11px;cursor:pointer}
+.bs-chat-quick button:hover{background:#e9e7d9}
+.bs-chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid #e2dfd2;background:#fff}
+.bs-chat-form input{min-width:0;flex:1;border:1px solid #d5d2c4;border-radius:22px;padding:11px 14px;outline:none;font-size:13px}
+.bs-chat-form input:focus{border-color:#596344}
+.bs-chat-form button{width:40px;height:40px;border:0;border-radius:50%;background:#4f5838;color:#fff;font-size:19px;cursor:pointer}
+.bs-chat-footer{text-align:center;padding:0 8px 8px;background:#fff;color:#888;font-size:10px}
+@media(max-width:480px){.bs-chatbot{right:14px;bottom:14px}.bs-chat-window{width:min(350px,calc(100vw - 28px));height:min(490px,calc(100vh - 95px));bottom:60px}.bs-chat-toggle{padding:11px 15px}}

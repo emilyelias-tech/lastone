@@ -1,0 +1,370 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Angleton;
+  src: url("../fontes/TAN-Angleton-Regular.ttf");
+}
+
+html, body {
+  background-image: url("../imagens/fundo.png");
+  background-color: #DDD4B9;
+  width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: Angleton, 'Plus Jakarta Sans', sans-serif;
+  color: #1E2118;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #bbb59e;
+  padding: 5px 35px;
+  width: 100%;
+  min-height: 130px;
+  box-sizing: border-box;
+}
+
+.img {
+  width: auto;
+  height: 120px;
+  position: static;
+  margin: 0;
+  border-radius: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  font-size: 20px; /* Padronizado para o tamanho correto dos links */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4f5838;
+  font-size: 20px;
+}
+
+.nav-links a:hover {
+  color: #858354;
+  border-bottom: 2px solid #4f5838;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.nav-mage {
+    width: 60px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+.container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 50px 40px 80px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page-header {
+  margin-bottom: 32px;
+}
+  
+.page-header h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.6rem;
+  font-weight: 400;
+  color: #4A5638;
+  margin-bottom: 8px;
+}
+  
+.page-header p {
+  font-size: 1rem;
+  color: #4A5638;
+}
+
+.botao {
+  background-color: #D9D1BA;
+  color: #1E2118;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 28px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 4;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s, transform 0.15s;
+  text-decoration: none;
+}
+
+.botao:hover {
+  background-color: #e4decb;
+  transform: translateY(-1px);
+}
+
+.reminder-card {
+  background-color: #BDB6A2;
+  border-radius: 20px;
+  padding: 26px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 50px;
+  width: 100%;
+}
+
+.reminder-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.bell-circle {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  border-radius: 50%;
+  background-color: #4A5638;
+  color: #E2DFD7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.small-label {
+  display: block;
+  font-size: 0.95rem;
+  color: #1E2118;
+  margin-bottom: 4px;
+}
+
+.informacao h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: #4A5638;
+  margin-bottom: 4px;
+}
+
+.informacao p {
+  font-size: 14px;
+  color: #1E2118;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 0.95rem;
+  color: #1E2118;
+  margin-bottom: 4px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.3rem;
+  font-weight: 400;
+  color: #84875D;
+  margin-bottom: 24px;
+}
+
+.schedule-section {
+  margin-bottom: 50px;
+  width: 100%;
+}
+
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+
+.appointment-card {
+  background-color: #BDB6A2;
+  border-radius: 24px;
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+}
+
+.card-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.date-badge {
+  background-color: #4A5638;
+  color: #E2DFD7;
+  width: 76px;
+  height: 80px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.date-badge .day {
+  font-size: 2rem;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.date-badge .month {
+  font-size: 1.15rem;
+  margin-top: 2px;
+}
+
+.status-pill {
+  display: inline-block;
+  background-color: #4A5638;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 4px 16px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.appointment-details h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #4A5638;
+  margin-bottom: 4px;
+}
+
+.appointment-details p {
+  font-size: 0.95rem;
+  color: #1E2118;
+}
+
+.aftercare-section {
+  width: 100%;
+}
+
+.aftercare-card {
+  background-color: #BDB6A2;
+  border-radius: 26px;
+  padding: 36px 40px;
+  width: 100%;
+}
+
+.aftercare-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.sparkle-circle {
+  width: 58px;
+  height: 58px;
+  min-width: 58px;
+  border-radius: 50%;
+  background-color: #D9D1BA;
+  color: #4A5638;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aftercare-header h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: #84875D;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 2px solid #4A5638;
+  border-bottom: 2px solid #4A5638;
+  padding: 22px 0;
+  margin-bottom: 28px;
+  width: 100%;
+}
+
+.tip-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+}
+
+.tip-item:first-child {
+  padding-left: 0;
+}
+
+.tip-item:not(:last-child) {
+  border-right: 2px solid #4A5638;
+}
+
+.tip-number {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.45rem;
+  color: #4A5638;
+}
+
+.tip-item p {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #1E2118;
+}
+
+.status-pill {
+    display: inline-block;
+    background-color: #485136;
+    color: #FFFFFF;
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.status-pill.cancelado {
+    background-color: #7D3C3C;
+    color: #FFFFFF;
+}
+
+.status-pill.confirmado {
+    background-color: #485136;
+    color: #FFFFFF;
+}
+
+.status-pill.concluido {
+    background-color: #5C6347;
+    color: #FFFFFF;
+}
+
+.status-pill.pendente {
+    background-color: #8C7A3E;
+    color: #FFFFFF;
+}
